@@ -133,7 +133,7 @@ This updated version has several advantages, such as using Scott's method in ApJ
 parallelized with OPENMP, working in both the Cartesian and spherical coordinate systems.
 
 The procedures under the directory "./writhe" are written in Mathematica by Prior & Neukirch and available online (refer to the following paper regarding the theory):
-> https://www.maths.dur.ac.uk/~ktch24/code.html
+> https://www.maths.dur.ac.uk/~ktch24/code.html   
 > https://scixplorer.org/abs/2006JPhA...39.8321B/abstract
 
 The procedures under the directory "mutual_helicity" are written by Kai Yang. It calculates the mutual helicity with the relative footpoint position, based on the theory proposed by Demoulin et al. (2006, SoPh). It also computes the Gauss linking number between two lines: line1 and line2.
