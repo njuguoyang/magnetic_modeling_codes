@@ -1,4 +1,4 @@
-These IDL and FORTRAN procedures are provided to process magnetic field observation data 
+These IDL, FORTRAN, and Mathematica procedures are provided to process magnetic field observation data 
 and analyze magnetic field models. 
 Please refer to the following papers for the description of the 
 analyzing steps:  
@@ -21,6 +21,7 @@ directories:
 > ./null_point  
 > ./prepro_wie  
 > ./twist  
+> ./mutual_helicity
 > 
 which should be put under the search paths of IDL. 
 
@@ -44,6 +45,11 @@ The FORTRAN codes under
 > ./QSL   
 > 
 are used for removing the ambiguity and computing quasi-separatrix layers.
+
+The Mathematica codes under
+> ./writhe
+>
+are used for computing the writhe number of a 3D curve.
 
 An example of the working flow is as follows:
 
