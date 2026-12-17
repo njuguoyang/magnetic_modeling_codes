@@ -2,9 +2,9 @@ These IDL, FORTRAN, and Mathematica procedures are provided to process magnetic 
 and analyze magnetic field models. 
 Please refer to the following papers for the description of the 
 analyzing steps:  
-> https://ui.adsabs.harvard.edu/abs/2013A%26A...555A..19G  
-> https://ui.adsabs.harvard.edu/abs/2013ApJ...779..157G  
-> https://ui.adsabs.harvard.edu/abs/2017ScChD..60.1408G  
+> https://scixplorer.org/abs/2013A&A...555A..19G/abstract  
+> https://scixplorer.org/abs/2013ApJ...779..157G/abstract  
+> https://scixplorer.org/abs/2017ScChD..60.1408G/abstract  
 
 The procedures under the directory "./example_vmf", 
 are written by Yang Guo. They are examples for reading HMI data, removing 
