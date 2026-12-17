@@ -1,4 +1,6 @@
 *.pro linguist-language=IDL
 *.f90 linguist-language=Fortran
 *.t linguist-language=Fortran
-.int linguist-language=Text
+*.int linguist-language=Text
+*.txt linguist-language=Text
+*.m linguist-language=Wolfram Language
