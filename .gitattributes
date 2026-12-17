@@ -4,4 +4,4 @@
 *.int linguist-language=Text
 *.txt linguist-language=Text
 *.m linguist-language=Wolfram
-*.nb linguist-language=Text
+*.nb linguist-language=Wolfram
