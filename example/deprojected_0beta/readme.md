@@ -6,8 +6,8 @@ with MPI-AMRVAC version 3.0.
 The files have to be used in combination with MPI-AMRVAC version 3.0. Download the
 latest version and use the following Git command in a Git repository:
 
-> cd ~/codes
-> git clone https://github.com/amrvac/amrvac.git
+> cd ~/codes    
+> git clone https://github.com/amrvac/amrvac.git    
 > cd ~/codes/amrvac
 
 The inverse projection is performed in the following steps:
