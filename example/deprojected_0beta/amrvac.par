@@ -2,7 +2,7 @@
 
  &filelist
         base_filename='data/20101111_hmi'       
-	saveprim=.true.
+     	saveprim=.true.
         nwauxio=9
         convert=.true.
         convert_type='user'
