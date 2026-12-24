@@ -27,8 +27,8 @@ same units expected by `mod_usr.t`.
 (2) Edit `mod_usr.t` and replace the numerical values of `phi00`, `lat00`, and
 `B00` around lines 67–69 with the values obtained from `05projection.pro`:
 
-> phi00 = Lcc
-> lat00 = Bcc
+> phi00 = Lcc    
+> lat00 = Bcc    
 > B00   = B0
 
 (3) Set up `amrvac.par` for the de-projection run and make sure the
